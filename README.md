@@ -24,7 +24,7 @@ Teaching Assistant & MSc student at Ain Shams University · Cairo, Egypt
 | [**4-DOF Pick & Place Robot**](https://github.com/Andrew702/4-DOF-Pick-Place-Robot) | SCARA arm with PID-controlled joints, simulated in Gazebo | ROS, C++, embedded |
 | [**BMB E-Commerce**](https://github.com/Andrew702/BMB-ECommerce) | E-commerce API + storefront with audit trail, order state machine, 57 integration tests | ASP.NET Core, EF Core, xUnit |
 
-**Private work tools:** Revit (pyRevit) and ZWCAD (AutoLISP) automation for MEP design. These cover sprinkler layout and NFPA pipe sizing, chilled-water network sizing, and HVAC room takeoffs, and each is built with its own Claude Code agent kit. Happy to demo on request.
+**MEP design automation:** [CadCustomTools](https://github.com/Andrew702/CadCustomTools) (ZWCAD / AutoLISP) and [RevitCustomTools](https://github.com/Andrew702/RevitCustomTools) (pyRevit). These cover sprinkler layout and NFPA pipe sizing, chilled-water network sizing, and HVAC room takeoffs, and each is built and tested with its own Claude Code agent kit (skills, subagents, hooks).
 
 ## How I work
 
